@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none" role="img" aria-label="Software development illustration">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="800" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#141820"/>
+      <stop offset="1" stop-color="#1a2230"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#85b0c4"/>
+      <stop offset="1" stop-color="#5a8896"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="400" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#85b0c4" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#85b0c4"/>
+      <stop offset="1" stop-color="#85b0c4" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="400" rx="16" fill="url(#bgGrad)"/>
+  <circle cx="680" cy="60" r="120" fill="#85b0c4" fill-opacity="0.06"/>
+  <circle cx="120" cy="340" r="90" fill="#6da99a" fill-opacity="0.05"/>
+
+  <!-- Grid dots -->
+  <g fill="#ffffff" fill-opacity="0.04">
+    <circle cx="40" cy="40" r="1.5"/><circle cx="80" cy="40" r="1.5"/><circle cx="120" cy="40" r="1.5"/>
+    <circle cx="40" cy="80" r="1.5"/><circle cx="80" cy="80" r="1.5"/><circle cx="120" cy="80" r="1.5"/>
+    <circle cx="680" cy="320" r="1.5"/><circle cx="720" cy="320" r="1.5"/><circle cx="760" cy="320" r="1.5"/>
+    <circle cx="680" cy="360" r="1.5"/><circle cx="720" cy="360" r="1.5"/><circle cx="760" cy="360" r="1.5"/>
+  </g>
+
+  <!-- Code window (left) -->
+  <rect x="48" y="72" width="280" height="256" rx="12" fill="#1c222d" stroke="#ffffff" stroke-opacity="0.1"/>
+  <rect x="48" y="72" width="280" height="36" rx="12" fill="#252d3d"/>
+  <rect x="48" y="96" width="280" height="12" fill="#252d3d"/>
+  <circle cx="68" cy="90" r="5" fill="#c48888" fill-opacity="0.8"/>
+  <circle cx="84" cy="90" r="5" fill="#c4a574" fill-opacity="0.8"/>
+  <circle cx="100" cy="90" r="5" fill="#85b0c4" fill-opacity="0.8"/>
+  <text x="68" y="130" font-family="monospace" font-size="11" fill="#64748b">&lt;/&gt;</text>
+  <text x="90" y="130" font-family="monospace" font-size="11" fill="#85b0c4">LogicLayer</text>
+  <text x="68" y="158" font-family="monospace" font-size="10" fill="#94a3b8">const build = async () =&gt; {</text>
+  <text x="84" y="178" font-family="monospace" font-size="10" fill="#6da99a">  await deploy();</text>
+  <text x="84" y="198" font-family="monospace" font-size="10" fill="#94a3b8">  return success;</text>
+  <text x="68" y="218" font-family="monospace" font-size="10" fill="#94a3b8">};</text>
+  <rect x="68" y="240" width="120" height="6" rx="3" fill="#ffffff" fill-opacity="0.06"/>
+  <rect x="68" y="256" width="200" height="6" rx="3" fill="#ffffff" fill-opacity="0.06"/>
+  <rect x="68" y="272" width="160" height="6" rx="3" fill="#ffffff" fill-opacity="0.06"/>
+  <rect x="68" y="296" width="80" height="22" rx="6" fill="url(#cyanGrad)" fill-opacity="0.25" stroke="#85b0c4" stroke-opacity="0.5"/>
+  <text x="88" y="311" font-family="sans-serif" font-size="10" fill="#85b0c4" font-weight="600">Run</text>
+
+  <!-- Dashboard panel (right) -->
+  <rect x="360" y="72" width="392" height="256" rx="12" fill="#1c222d" stroke="#ffffff" stroke-opacity="0.1"/>
+  <rect x="360" y="72" width="392" height="36" rx="12" fill="#252d3d"/>
+  <rect x="360" y="96" width="392" height="12" fill="#252d3d"/>
+  <text x="380" y="94" font-family="sans-serif" font-size="11" fill="#cbd5e1" font-weight="600">Analytics Dashboard</text>
+
+  <!-- Metric cards -->
+  <rect x="380" y="116" width="82" height="52" rx="8" fill="#85b0c4" fill-opacity="0.12" stroke="#85b0c4" stroke-opacity="0.3"/>
+  <text x="392" y="136" font-family="sans-serif" font-size="9" fill="#94a3b8">Clicks</text>
+  <text x="392" y="156" font-family="sans-serif" font-size="16" fill="#85b0c4" font-weight="700">223</text>
+
+  <rect x="474" y="116" width="82" height="52" rx="8" fill="#6da99a" fill-opacity="0.1" stroke="#6da99a" stroke-opacity="0.3"/>
+  <text x="486" y="136" font-family="sans-serif" font-size="9" fill="#94a3b8">Views</text>
+  <text x="486" y="156" font-family="sans-serif" font-size="16" fill="#6da99a" font-weight="700">17K</text>
+
+  <rect x="568" y="116" width="82" height="52" rx="8" fill="#c4a574" fill-opacity="0.1" stroke="#c4a574" stroke-opacity="0.3"/>
+  <text x="580" y="136" font-family="sans-serif" font-size="9" fill="#94a3b8">CTR</text>
+  <text x="580" y="156" font-family="sans-serif" font-size="16" fill="#c4a574" font-weight="700">1.3%</text>
+
+  <rect x="662" y="116" width="70" height="52" rx="8" fill="#9a8ab8" fill-opacity="0.1" stroke="#9a8ab8" stroke-opacity="0.3"/>
+  <text x="672" y="136" font-family="sans-serif" font-size="9" fill="#94a3b8">Rank</text>
+  <text x="672" y="156" font-family="sans-serif" font-size="16" fill="#9a8ab8" font-weight="700">25</text>
+
+  <!-- Stylized chart area -->
+  <rect x="380" y="180" width="352" height="132" rx="8" fill="#141820" stroke="#ffffff" stroke-opacity="0.06"/>
+  <line x1="400" y1="290" x2="712" y2="290" stroke="#ffffff" stroke-opacity="0.08"/>
+  <polyline points="400,270 440,240 480,255 520,210 560,225 600,190 640,200 680,170 712,185" stroke="url(#lineGrad)" stroke-width="2.5" fill="none" filter="url(#glow)"/>
+  <polyline points="400,285 440,275 480,280 520,265 560,270 600,250 640,260 680,245 712,255" stroke="#6da99a" stroke-width="1.5" fill="none" stroke-opacity="0.6"/>
+  <polyline points="400,295 440,290 480,292 520,288 560,290 600,285 640,287 680,283 712,286" stroke="#9a8ab8" stroke-width="1.5" fill="none" stroke-opacity="0.5"/>
+
+  <!-- Floating nodes -->
+  <circle cx="340" cy="120" r="8" fill="#85b0c4" fill-opacity="0.2" stroke="#85b0c4" stroke-opacity="0.6"/>
+  <circle cx="340" cy="120" r="3" fill="#85b0c4"/>
+  <line x1="348" y1="120" x2="360" y2="120" stroke="#85b0c4" stroke-opacity="0.4" stroke-width="1"/>
+
+  <rect x="330" y="280" width="16" height="16" rx="4" fill="none" stroke="#6da99a" stroke-opacity="0.5" transform="rotate(15 338 288)"/>
+  <circle cx="760" cy="88" r="6" fill="none" stroke="#c4a574" stroke-opacity="0.5"/>
+  <circle cx="760" cy="88" r="2" fill="#c4a574" fill-opacity="0.8"/>
+</svg>
