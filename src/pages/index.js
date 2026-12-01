@@ -1,0 +1,17 @@
+export { default as HomePage } from './HomePage';
+export { default as CaseStudiesPage } from './CaseStudiesPage';
+export { default as DocumentationPage } from './DocumentationPage';
+export { default as OdooModulesPage } from './OdooModulesPage';
+export { default as PrivacyPolicyPage } from './PrivacyPolicyPage';
+export { default as TermsOfServicePage } from './TermsOfServicePage';
+export { default as AiPage } from './services/AiPage';
+export { default as CustomPage } from './services/CustomPage';
+export { default as DesignPage } from './services/DesignPage';
+export { default as ErpPage } from './services/ErpPage';
+export { default as MvpPage } from './services/MvpPage';
+export { default as OdooPage } from './services/OdooPage';
+export { default as FleetPulsePage } from './products/FleetPulsePage';
+export { default as School360Page } from './products/School360Page';
+export { default as LogicDashboardSuitePage } from './odoo-modules/LogicDashboardSuitePage';
+export { default as UaeDistributionPage } from './odoo-modules/UaeDistributionPage';
+export { default as DhakaPage } from './DhakaPage';
