@@ -27,7 +27,14 @@ npm run build
 npm run preview
 ```
 
-Deploy the `dist/` folder to Hostinger (or any static host). SPA fallback should serve `index.html` for client routes.
+Deploy via **Cloudflare Pages** (Git integration on `main`):
+
+- Build command: `npm run build`
+- Output directory: `dist`
+- Node version: `20`
+- SPA fallback: [`public/_redirects`](public/_redirects) (`/* → /index.html` 200)
+
+Custom domain: `logiclayerhq.com` (and `www`) configured in the Pages project.
 
 ## Architecture
 
